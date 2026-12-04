@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T08:15:11.635597+00:00",
+  "generated_at": "2026-12-04T18:11:29.273464+00:00",
   "summary": {
-    "total_complete": 2553,
-    "commercial_ok": 2202,
-    "non_commercial": 330,
-    "commercial_unknown": 21,
-    "unverified": 51,
+    "total_complete": 2631,
+    "commercial_ok": 2252,
+    "non_commercial": 359,
+    "commercial_unknown": 20,
+    "unverified": 62,
     "unique_license_ids": 30
   },
   "by_license": {
@@ -14,67 +14,67 @@
       "display_name": "Open government data",
       "url": null,
       "commercial_use": true,
-      "count": 707
+      "count": 709
     },
     "pd-gov": {
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 522
+      "count": 550
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
       "url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true,
-      "count": 387
+      "count": 394
     },
     "custom-terms": {
       "display_name": "Custom terms of use",
       "url": null,
       "commercial_use": null,
-      "count": 283
+      "count": 301
     },
     "cc-by-4.0": {
       "display_name": "CC BY 4.0",
       "url": "https://creativecommons.org/licenses/by/4.0/",
       "commercial_use": true,
-      "count": 127
+      "count": 132
     },
     "custom-nc": {
       "display_name": "Custom non-commercial terms",
       "url": null,
       "commercial_use": false,
-      "count": 89
+      "count": 91
     },
     "ogl-3.0": {
       "display_name": "OGL v3.0",
       "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
       "commercial_use": true,
-      "count": 65
+      "count": 67
     },
     "eur-lex": {
       "display_name": "EUR-Lex reuse notice",
       "url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
       "commercial_use": true,
-      "count": 63
+      "count": 64
     },
     "unverified": {
       "display_name": "Unverified — needs research",
       "url": null,
       "commercial_use": null,
-      "count": 51
+      "count": 62
     },
     "pd-de": {
       "display_name": "Public domain — 5 UrhG",
       "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
       "commercial_use": true,
-      "count": 45
+      "count": 46
     },
     "licence-ouverte-2.0": {
       "display_name": "Licence Ouverte 2.0",
       "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
       "commercial_use": true,
-      "count": 43
+      "count": 44
     },
     "odbl-1.0": {
       "display_name": "ODbL 1.0",
@@ -86,7 +86,7 @@
       "display_name": "CC0 1.0",
       "url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commercial_use": true,
-      "count": 26
+      "count": 27
     },
     "ogl-canada": {
       "display_name": "Open Government Licence — Canada",
@@ -98,7 +98,7 @@
       "display_name": "",
       "url": null,
       "commercial_use": null,
-      "count": 17
+      "count": 16
     },
     "cc-by-nc-sa": {
       "display_name": "CC BY-NC-SA 4.0",
@@ -409,15 +409,6 @@
       "commercial_use": true
     },
     {
-      "id": "AL/DPT-TaxGuidance",
-      "country": "AL",
-      "name": "Albania DPT Tax Guidance (Drejtoria e Përgjithshme e Tatimeve)",
-      "license_id": "",
-      "license_name": "",
-      "license_url": null,
-      "commercial_use": null
-    },
-    {
       "id": "AL/EURALIUS",
       "country": "AL",
       "name": "EURALIUS Albanian Legislation (English Translations)",
@@ -652,6 +643,15 @@
       "commercial_use": true
     },
     {
+      "id": "AT/AVN",
+      "country": "AT",
+      "name": "Amtliche Veterinärnachrichten — Official Veterinary Announcements",
+      "license_id": "cc-by-4.0",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": true
+    },
+    {
       "id": "AT/AsylGH",
       "country": "AT",
       "name": "Austrian Asylum Court (Asylgerichtshof) — Decisions and Headnotes",
@@ -778,6 +778,15 @@
       "commercial_use": true
     },
     {
+      "id": "AT/MRP",
+      "country": "AT",
+      "name": "Ministerrat — Beschlussprotokolle (Austrian Council of Ministers Decision Protocols)",
+      "license_id": "cc-by-4.0",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": true
+    },
+    {
       "id": "AT/OGH",
       "country": "AT",
       "name": "Austrian Supreme Court (Oberster Gerichtshof)",
@@ -799,6 +808,15 @@
       "id": "AT/Parlament",
       "country": "AT",
       "name": "Parlament Österreich — Regierungsvorlagen (government bills with legislative materials)",
+      "license_id": "cc-by-4.0",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": true
+    },
+    {
+      "id": "AT/PruefGewO",
+      "country": "AT",
+      "name": "Prüfungsordnungen nach der Gewerbeordnung — Trade Examination Regulations",
       "license_id": "cc-by-4.0",
       "license_name": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -835,6 +853,15 @@
       "id": "AT/UBAS",
       "country": "AT",
       "name": "Austrian Independent Federal Asylum Senate (Unabhaengiger Bundesasylsenat) — Decisions and Headnotes",
+      "license_id": "cc-by-4.0",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": true
+    },
+    {
+      "id": "AT/UPTS",
+      "country": "AT",
+      "name": "Unabhängiger Parteien-Transparenz-Senat — Party Transparency Senate Decisions",
       "license_id": "cc-by-4.0",
       "license_name": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -1498,6 +1525,15 @@
       "commercial_use": true
     },
     {
+      "id": "BE/FISCONETplus-Jurisprudence",
+      "country": "BE",
+      "name": "Belgian Tax Case Law (FISCONETplus Jurisprudence)",
+      "license_id": "ogd",
+      "license_name": "Belgian Open Government Data",
+      "license_url": "https://data.gov.be/en/licence-conditions",
+      "commercial_use": true
+    },
+    {
       "id": "BE/FSMA",
       "country": "BE",
       "name": "Belgian Financial Services Authority (FSMA)",
@@ -1550,6 +1586,15 @@
       "license_name": "Belgian court decisions (official acts, art. XI.172 §2 CDE); Unia summaries without a stated licence",
       "license_url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
       "commercial_use": false
+    },
+    {
+      "id": "BE/VLABEL",
+      "country": "BE",
+      "name": "Vlaamse Belastingdienst (VLABEL) - voorafgaande beslissingen",
+      "license_id": "ogd",
+      "license_name": "Vrij hergebruik (art. II.55 Bestuursdecreet)",
+      "license_url": "https://www.vlaanderen.be/over-vlaanderenbe/disclaimer",
+      "commercial_use": true
     },
     {
       "id": "BE/VRM",
@@ -1721,6 +1766,15 @@
       "license_name": "Open Government Data",
       "license_url": "https://data.egov.bg/",
       "commercial_use": true
+    },
+    {
+      "id": "BH/Courts",
+      "country": "BH",
+      "name": "Bahrain Court Decisions (sjc.bh)",
+      "license_id": "custom-terms",
+      "license_name": "Supreme Judicial Council terms (no reuse terms published; unverified)",
+      "license_url": "https://www.sjc.bh/",
+      "commercial_use": false
     },
     {
       "id": "BH/LLOCLegislation",
@@ -1975,6 +2029,15 @@
       "commercial_use": true
     },
     {
+      "id": "BO/AIT",
+      "country": "BO",
+      "name": "AIT - Autoridad de Impugnación Tributaria (Recurso de Alzada and Recurso Jerárquico resolutions)",
+      "license_id": "unverified",
+      "license_name": "Unverified (official public registry; no reuse terms found on ait.gob.bo)",
+      "license_url": null,
+      "commercial_use": false
+    },
+    {
       "id": "BO/GacetaOficial",
       "country": "BO",
       "name": "Bolivia Official Gazette (Gaceta Oficial)",
@@ -2035,6 +2098,15 @@
       "license_id": "pd-gov",
       "license_name": "Public Domain (Brazilian Government)",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "BR/ANVISA",
+      "country": "BR",
+      "name": "ANVISA - Brazilian Health Regulatory Agency Legislation",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (official acts, Lei 9.610/1998 art. 8 IV)",
+      "license_url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
       "commercial_use": true
     },
     {
@@ -2107,6 +2179,15 @@
       "license_id": "ogd",
       "license_name": "Open government data",
       "license_url": "https://dados.gov.br",
+      "commercial_use": true
+    },
+    {
+      "id": "BR/RFB-AtosNormativos",
+      "country": "BR",
+      "name": "Receita Federal normative and interpretative acts (Instruções Normativas, ADI, ADN, Pareceres Normativos, Soluções de Divergência, SCI)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (official acts, Lei 9.610/1998 art. 8 IV)",
+      "license_url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
       "commercial_use": true
     },
     {
@@ -2902,6 +2983,15 @@
       "commercial_use": false
     },
     {
+      "id": "CA/VRAB",
+      "country": "CA",
+      "name": "Veterans Review and Appeal Board — interpretation and leading decisions",
+      "license_id": "custom-nc",
+      "license_name": "VRAB — Terms and Conditions (non-commercial reproduction)",
+      "license_url": "https://www.vrab-tacra.gc.ca/en/terms-and-conditions",
+      "commercial_use": false
+    },
+    {
       "id": "CA/YukonCourts",
       "country": "CA",
       "name": "Yukon Courts — judgment database",
@@ -3411,6 +3501,15 @@
       "name": "Chilean SII Tax Oficios (Administrative Rulings)",
       "license_id": "ogd",
       "license_name": "Chilean government open data — official SII oficios are public administrative acts. Chile's Ley de Transparencia (Ley 20.285) mandates open access to government information.",
+      "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "CL/SII-Resoluciones",
+      "country": "CL",
+      "name": "Chilean SII Resoluciones Exentas",
+      "license_id": "ogd",
+      "license_name": "Chilean government open data — official SII resolutions are public administrative acts. Chile's Ley de Transparencia (Ley 20.285) mandates open access to government information.",
       "license_url": null,
       "commercial_use": true
     },
@@ -4362,11 +4461,11 @@
     {
       "id": "DE/BKartA-Verbraucher",
       "country": "DE",
-      "name": "German Consumer Protection (vzbv)",
-      "license_id": "pd-de",
-      "license_name": "§ 5 UrhG",
-      "license_url": "https://www.gesetze-im-internet.de/urhg/__5.html",
-      "commercial_use": true
+      "name": "Verbraucherzentrale Bundesverband (vzbv) publications (consumer association, not the Bundeskartellamt)",
+      "license_id": "custom-terms",
+      "license_name": "vzbv imprint terms (© Verbraucherzentrale Bundesverband e.V.; copying allowed unaltered with source credit; commercial reuse not addressed)",
+      "license_url": "https://www.vzbv.de/impressum",
+      "commercial_use": false
     },
     {
       "id": "DE/BKartG",
@@ -4612,6 +4711,15 @@
       "commercial_use": false
     },
     {
+      "id": "DE/G-BA",
+      "country": "DE",
+      "name": "Gemeinsamer Bundesausschuss (G-BA) decisions (Beschlüsse)",
+      "license_id": "pd-de",
+      "license_name": "§ 5 UrhG",
+      "license_url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "commercial_use": true
+    },
+    {
       "id": "DE/HamburgCaseLaw",
       "country": "DE",
       "name": "Hamburg State Court Decisions (justiz.hamburg.de)",
@@ -4788,6 +4896,15 @@
       "name": "German Federal Environment Agency (UBA)",
       "license_id": "pd-de",
       "license_name": "Public domain — § 5 UrhG",
+      "license_url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "commercial_use": true
+    },
+    {
+      "id": "DE/Verwaltungsvorschriften",
+      "country": "DE",
+      "name": "Federal administrative regulations (Verwaltungsvorschriften im Internet)",
+      "license_id": "pd-de",
+      "license_name": "§ 5 UrhG",
       "license_url": "https://www.gesetze-im-internet.de/urhg/__5.html",
       "commercial_use": true
     },
@@ -5132,6 +5249,15 @@
       "license_name": "Public domain (government)",
       "license_url": "https://justicia.gob.do/apis-judiciales/",
       "commercial_use": true
+    },
+    {
+      "id": "DO/TribunalConstitucional",
+      "country": "DO",
+      "name": "Dominican Republic Constitutional Court",
+      "license_id": "custom-terms",
+      "license_name": "Custom terms (unverified; site footer '© Todos los Derechos Reservados')",
+      "license_url": "https://www.tribunalconstitucional.gob.do/",
+      "commercial_use": false
     },
     {
       "id": "DO/TribunalSuperiorElectoral",
@@ -5719,6 +5845,15 @@
       "commercial_use": true
     },
     {
+      "id": "ES/ConsejoEstado",
+      "country": "ES",
+      "name": "Spain — Consejo de Estado, dictámenes (BOE doctrina)",
+      "license_id": "pd-gov",
+      "license_name": "Not subject to copyright — Ley de Propiedad Intelectual, art. 13 (dictámenes de los organismos públicos); BOE reuse terms require citing the source",
+      "license_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13",
+      "commercial_use": true
+    },
+    {
       "id": "ES/ConsejoNavarra",
       "country": "ES",
       "name": "Consejo de Navarra — dictámenes",
@@ -6286,6 +6421,15 @@
       "commercial_use": true
     },
     {
+      "id": "EU/ECHA",
+      "country": "EU",
+      "name": "European Chemicals Agency (ECHA)",
+      "license_id": "unverified",
+      "license_name": "Unverified (© European Chemicals Agency)",
+      "license_url": null,
+      "commercial_use": false
+    },
+    {
       "id": "EU/ECJ-Tax",
       "country": "EU",
       "name": "ECJ Tax Cases",
@@ -6502,6 +6646,15 @@
       "commercial_use": true
     },
     {
+      "id": "EU/EUAA-CaseLaw",
+      "country": "EU",
+      "name": "EUAA Case Law Database (EU Agency for Asylum)",
+      "license_id": "eur-lex",
+      "license_name": "EU reuse policy (EUAA copyright notice)",
+      "license_url": "https://www.euaa.europa.eu/legal",
+      "commercial_use": true
+    },
+    {
       "id": "EU/EUIPO",
       "country": "EU",
       "name": "EU Intellectual Property Office (EUIPO)",
@@ -6691,12 +6844,30 @@
       "commercial_use": true
     },
     {
+      "id": "EU/TRIS",
+      "country": "EU",
+      "name": "TRIS — Technical Regulation Information System (Directive (EU) 2015/1535 notifications)",
+      "license_id": "unverified",
+      "license_name": "Unverified (European Commission legal notice; notified drafts are Member State documents)",
+      "license_url": "https://commission.europa.eu/legal-notice_en",
+      "commercial_use": false
+    },
+    {
       "id": "EU/Treaties",
       "country": "EU",
       "name": "EU — Treaties (Primary Law)",
       "license_id": "eur-lex",
       "license_name": "EU institutional reuse (Decision 2011/833/EU)",
       "license_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011D0833",
+      "commercial_use": true
+    },
+    {
+      "id": "EU/VATCommittee-Guidelines",
+      "country": "EU",
+      "name": "VAT Committee — guidelines resulting from its meetings (Art. 398 VAT Directive, DG TAXUD)",
+      "license_id": "cc-by-4.0",
+      "license_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "commercial_use": true
     },
     {
@@ -7123,6 +7294,15 @@
       "commercial_use": true
     },
     {
+      "id": "FR/BOFiP-Archives",
+      "country": "FR",
+      "name": "BOFiP-Archives - DGFiP tax doctrine published before 12 September 2012",
+      "license_id": "licence-ouverte-2.0",
+      "license_name": "Licence Ouverte 2.0 / Open Licence (Etalab)",
+      "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "commercial_use": true
+    },
+    {
       "id": "FR/BulletinsOfficielsSociaux",
       "country": "FR",
       "name": "Bulletins officiels des ministères chargés des affaires sociales (Santé & Travail)",
@@ -7175,6 +7355,15 @@
       "license_name": "CGLPL website terms (all rights reserved)",
       "license_url": "https://www.cglpl.fr/mentions-legales",
       "commercial_use": false
+    },
+    {
+      "id": "FR/CNCDH",
+      "country": "FR",
+      "name": "Commission nationale consultative des droits de l'homme (CNCDH) — avis",
+      "license_id": "custom-terms",
+      "license_name": "CNCDH website terms (re-use with attribution)",
+      "license_url": "https://www.cncdh.fr/mentions-legales",
+      "commercial_use": true
     },
     {
       "id": "FR/CNDA",
@@ -8214,11 +8403,11 @@
     {
       "id": "HK/IRD-TaxDoctrine",
       "country": "HK",
-      "name": "Hong Kong IRD Tax Guidance (DIPNs, SOIPNs & Advance Rulings)",
-      "license_id": "ogd",
-      "license_name": "IRD terms",
-      "license_url": "https://www.ird.gov.hk/eng/ppr/dip.htm",
-      "commercial_use": true
+      "name": "Hong Kong IRD Tax Guidance (DIPNs, EDOIPNs, SOIPNs & Advance Rulings)",
+      "license_id": "custom-nc",
+      "license_name": "IRD Copyright Notice (non-commercial)",
+      "license_url": "https://www.ird.gov.hk/eng/notices.htm",
+      "commercial_use": false
     },
     {
       "id": "HK/MMT",
@@ -8914,6 +9103,15 @@
       "commercial_use": true
     },
     {
+      "id": "IL/SupremeCourtHebrew",
+      "country": "IL",
+      "name": "Israeli Supreme Court Decisions (Hebrew — Judicial Authority)",
+      "license_id": "custom-terms",
+      "license_name": "Judicial Authority Terms of Use",
+      "license_url": "https://www.court.gov.il/NGCS.Web.Site/Docs/WebTermsOfUse.pdf",
+      "commercial_use": false
+    },
+    {
       "id": "IL/Versa-SupremeCourt",
       "country": "IL",
       "name": "Israeli Supreme Court Decisions (English Translations)",
@@ -9033,7 +9231,7 @@
     {
       "id": "IN/GSTCouncil-AdvanceRulings",
       "country": "IN",
-      "name": "India GST Authority for Advance Ruling — orders of all States/UTs (GST Council)",
+      "name": "India GST Authority for Advance Ruling and Appellate Authority — orders of all States/UTs (GST Council)",
       "license_id": "custom-terms",
       "license_name": "GST Council Copyright Policy — reproduction free of charge after permission by e-mail",
       "license_url": "https://gstcouncil.gov.in/en/copyright-policy",
@@ -9452,6 +9650,15 @@
       "license_name": "ODbL 1.0 (Juricaf/AHJUCAF)",
       "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
       "commercial_use": true
+    },
+    {
+      "id": "INTL/CEMAC-Legislation",
+      "country": "INTL",
+      "name": "CEMAC Legal Instruments (Règlements, Directives, Actes, Décisions, Traités)",
+      "license_id": "custom-terms",
+      "license_name": "CEMAC official legal instruments; cemac.int states 'Copyright © 2026 CEMAC' and publishes no reuse terms",
+      "license_url": "https://cemac.int/",
+      "commercial_use": false
     },
     {
       "id": "INTL/CEMACCourt",
@@ -10690,10 +10897,10 @@
       "id": "INTL/WCO-Conventions",
       "country": "INTL",
       "name": "World Customs Organization Conventions & Legal Instruments",
-      "license_id": "ogd",
-      "license_name": "Open Government Data",
-      "license_url": null,
-      "commercial_use": true
+      "license_id": "custom-terms",
+      "license_name": "WCO legal notice — reproduction requires the WCO's written authorization",
+      "license_url": "https://www.wcoomd.org/en/copyright.aspx",
+      "commercial_use": false
     },
     {
       "id": "INTL/WENRA",
@@ -10739,15 +10946,6 @@
       "license_name": "WIPO Terms of Use",
       "license_url": "https://www.wipo.int/tools/en/disclaimer.html",
       "commercial_use": true
-    },
-    {
-      "id": "INTL/WIPOLex",
-      "country": "INTL",
-      "name": "WIPO Lex - Global IP Law Database",
-      "license_id": "custom-terms",
-      "license_name": "WIPO Lex Terms of Use",
-      "license_url": "https://www.wipo.int/en/web/wipolex/info/terms-of-use",
-      "commercial_use": false
     },
     {
       "id": "INTL/WMO-BasicDocs",
@@ -10876,11 +11074,38 @@
       "commercial_use": true
     },
     {
+      "id": "IS/Endurupptokudomur",
+      "country": "IS",
+      "name": "Icelandic Retrial Court (Endurupptökudómur)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — court judgments are excluded from copyright (Icelandic Copyright Act No. 73/1972, art. 9).",
+      "license_url": "https://www.althingi.is/lagas/nuna/1972073.html",
+      "commercial_use": true
+    },
+    {
+      "id": "IS/Heradsdomstolar",
+      "country": "IS",
+      "name": "Icelandic District Courts (Héraðsdómstólar)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — court judgments are excluded from copyright (Icelandic Copyright Act No. 73/1972, art. 9).",
+      "license_url": "https://www.althingi.is/lagas/nuna/1972073.html",
+      "commercial_use": true
+    },
+    {
       "id": "IS/Lagasafn",
       "country": "IS",
       "name": "Lagasafn - Icelandic Consolidated Legislation",
       "license_id": "pd-gov",
       "license_name": "Open government data, public domain — official government publications under Icelandic law.",
+      "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "IS/Landsrettur",
+      "country": "IS",
+      "name": "Icelandic Court of Appeal (Landsréttur)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — court judgments are excluded from copyright (Icelandic Copyright Act No. 73/1972, art. 9).",
       "license_url": null,
       "commercial_use": true
     },
@@ -10936,6 +11161,24 @@
       "license_id": "pd-gov",
       "license_name": "Open government data, public domain — official court decisions under Icelandic law.",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "IS/UUA",
+      "country": "IS",
+      "name": "Iceland — Úrskurðarnefnd umhverfis- og auðlindamála (Environmental and Natural Resources Board of Appeal), úrskurðir",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — Icelandic Copyright Act no. 73/1972, art. 9 (decisions of public authorities)",
+      "license_url": "https://www.althingi.is/lagas/nuna/1972073.html",
+      "commercial_use": true
+    },
+    {
+      "id": "IS/Umbodsmadur",
+      "country": "IS",
+      "name": "Iceland — Umboðsmaður Alþingis (Althingi Ombudsman), álit og bréf",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — Icelandic Copyright Act no. 73/1972, art. 9 (decisions of public authorities)",
+      "license_url": "https://www.althingi.is/lagas/nuna/1972073.html",
       "commercial_use": true
     },
     {
@@ -11170,6 +11413,15 @@
       "license_id": "cc-by-3.0",
       "license_name": "CC BY 3.0 IT",
       "license_url": "https://creativecommons.org/licenses/by/3.0/it/legalcode",
+      "commercial_use": true
+    },
+    {
+      "id": "IT/INPS",
+      "country": "IT",
+      "name": "Istituto Nazionale della Previdenza Sociale (INPS) — circolari e messaggi",
+      "license_id": "pd-gov",
+      "license_name": "Art. 5 L. 633/1941 (official acts not protected by copyright)",
+      "license_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633",
       "commercial_use": true
     },
     {
@@ -12037,6 +12289,15 @@
       "commercial_use": true
     },
     {
+      "id": "KR/DAPA-Interpretations",
+      "country": "KR",
+      "name": "Defense Acquisition Program Administration (방위사업청) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
       "id": "KR/EIAC",
       "country": "KR",
       "name": "Employment Insurance Review Committee Rulings (고용보험심사위원회 재결서)",
@@ -12091,6 +12352,15 @@
       "commercial_use": true
     },
     {
+      "id": "KR/KHS-Interpretations",
+      "country": "KR",
+      "name": "Korea Heritage Service (국가유산청) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
       "id": "KR/KINS",
       "country": "KR",
       "name": "Korea Institute of Nuclear Safety",
@@ -12136,6 +12406,15 @@
       "commercial_use": true
     },
     {
+      "id": "KR/MAFRA-Interpretations",
+      "country": "KR",
+      "name": "Ministry of Agriculture, Food and Rural Affairs (농림축산식품부) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
       "id": "KR/ME-Interpretations",
       "country": "KR",
       "name": "Ministry of Environment (환경부, now 기후에너지환경부) - Statutory Interpretations (법령해석)",
@@ -12163,6 +12442,15 @@
       "commercial_use": true
     },
     {
+      "id": "KR/MOE-Interpretations",
+      "country": "KR",
+      "name": "Ministry of Education (교육부) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
       "id": "KR/MOEL-Interpretations",
       "country": "KR",
       "name": "Ministry of Employment and Labor (고용노동부) - Statutory Interpretations (법령해석)",
@@ -12184,6 +12472,15 @@
       "id": "KR/MOIS-Interpretations",
       "country": "KR",
       "name": "Ministry of the Interior and Safety (행정안전부) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
+      "id": "KR/MOJ-Interpretations",
+      "country": "KR",
+      "name": "Ministry of Justice (법무부) - Statutory Interpretations (법령해석)",
       "license_id": "ogd",
       "license_name": "Copyright Act art. 24-2 (public works free use)",
       "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
@@ -12235,9 +12532,36 @@
       "commercial_use": true
     },
     {
+      "id": "KR/MPM-Interpretations",
+      "country": "KR",
+      "name": "Ministry of Personnel Management (인사혁신처) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
+      "id": "KR/MPVA-Interpretations",
+      "country": "KR",
+      "name": "Ministry of Patriots and Veterans Affairs (국가보훈부) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
       "id": "KR/MSIT-Interpretations",
       "country": "KR",
       "name": "Ministry of Science and ICT (과학기술정보통신부) - Statutory Interpretations (법령해석)",
+      "license_id": "ogd",
+      "license_name": "Copyright Act art. 24-2 (public works free use)",
+      "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
+      "commercial_use": true
+    },
+    {
+      "id": "KR/NFA-Interpretations",
+      "country": "KR",
+      "name": "National Fire Agency (소방청) - Statutory Interpretations (법령해석)",
       "license_id": "ogd",
       "license_name": "Copyright Act art. 24-2 (public works free use)",
       "license_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95",
@@ -13072,6 +13396,15 @@
       "commercial_use": true
     },
     {
+      "id": "MA/DGI-TaxGuidance",
+      "country": "MA",
+      "name": "Morocco Direction Générale des Impôts Circular Notes and Guidance (tax.gov.ma)",
+      "license_id": "pd-gov",
+      "license_name": "Official administrative texts excluded from copyright (Law 2-00 art. 8(a)); site notice reserves reproduction rights (see README)",
+      "license_url": "https://www.wipo.int/wipolex/fr/text/191410",
+      "commercial_use": true
+    },
+    {
       "id": "MA/SGG-BulletinOfficiel",
       "country": "MA",
       "name": "Morocco Official Bulletin (Bulletin Officiel)",
@@ -13282,10 +13615,10 @@
       "id": "MG/JurisprudenceJustice",
       "country": "MG",
       "name": "Madagascar Ministry of Justice Jurisprudence Database",
-      "license_id": "pd-gov",
-      "license_name": "Madagascar Government — public domain",
-      "license_url": null,
-      "commercial_use": true
+      "license_id": "unverified",
+      "license_name": "Unverified — no terms published; Loi 94-036 has no exclusion for court decisions",
+      "license_url": "https://jurisprudence.justice.gov.mg/",
+      "commercial_use": false
     },
     {
       "id": "MG/WIPOLex",
@@ -13327,10 +13660,10 @@
       "id": "MH/RMICourts-Regulations",
       "country": "MH",
       "name": "Marshall Islands — Administrative Regulations",
-      "license_id": "pd-gov",
-      "license_name": "Public Domain (Government)",
-      "license_url": null,
-      "commercial_use": true
+      "license_id": "custom-terms",
+      "license_name": "Custom terms (all rights reserved notice; commercial use unconfirmed)",
+      "license_url": "https://rmicourts.org/disclaimer/",
+      "commercial_use": false
     },
     {
       "id": "MK/AEC-Decisions",
@@ -13747,6 +14080,15 @@
       "commercial_use": true
     },
     {
+      "id": "MU/MRA-Legislation",
+      "country": "MU",
+      "name": "Mauritius Revenue Authority - Revenue Laws, Regulations and Finance Acts",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (official texts, Copyright Act 2014 s.5(b), Mauritius)",
+      "license_url": "https://www.icta.mu/documents/2021/08/copyright2014.pdf",
+      "commercial_use": true
+    },
+    {
       "id": "MU/MRA-TaxRulings",
       "country": "MU",
       "name": "Mauritius Revenue Authority Tax Rulings",
@@ -13771,6 +14113,15 @@
       "license_id": "ogd",
       "license_name": "Official Mauritian court judgments — published by the Judiciary of Mauritius. Court decisions are public judicial acts. Free public access.",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "MU/TaxAppealTribunal",
+      "country": "MU",
+      "name": "Mauritius Revenue Tribunal / Assessment Review Committee Decisions",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (judgments of a tribunal and official texts, Copyright Act 2014 s.5(b), (e), Mauritius)",
+      "license_url": "https://www.icta.mu/documents/2021/08/copyright2014.pdf",
       "commercial_use": true
     },
     {
@@ -13882,6 +14233,15 @@
       "commercial_use": true
     },
     {
+      "id": "MX/COFECE",
+      "country": "MX",
+      "name": "Comisión Federal de Competencia Económica (COFECE) - Resoluciones",
+      "license_id": "pd-gov",
+      "license_name": "Mexican administrative texts (Ley Federal del Derecho de Autor art. 14 fr. VIII, not protected)",
+      "license_url": "https://www.wipo.int/wipolex/edocs/lexdocs/laws/en/mx/mx003en.pdf",
+      "commercial_use": true
+    },
+    {
       "id": "MX/Coahuila-Legislation",
       "country": "MX",
       "name": "Congreso del Estado de Coahuila de Zaragoza — Leyes Estatales Vigentes",
@@ -13957,9 +14317,9 @@
       "id": "MX/PoderJudicialMorelos",
       "country": "MX",
       "name": "Poder Judicial del Estado de Morelos",
-      "license_id": "ogd",
-      "license_name": "Open government data",
-      "license_url": "https://datos.gob.mx",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (LFDA art. 14 fr. VIII, judicial texts)",
+      "license_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
       "commercial_use": true
     },
     {
@@ -14026,6 +14386,15 @@
       "commercial_use": true
     },
     {
+      "id": "MX/SAT-RMF",
+      "country": "MX",
+      "name": "SAT Resolución Miscelánea Fiscal (RMF) — rules in force",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (Ley Federal del Derecho de Autor, art. 14, fr. VIII)",
+      "license_url": "https://sidof.segob.gob.mx/notas/docFuente/4907028",
+      "commercial_use": true
+    },
+    {
       "id": "MX/SecretariaFiscalizacion",
       "country": "MX",
       "name": "Secretaría Anticorrupción y Buen Gobierno (ex SFP) — Normateca Interna",
@@ -14051,6 +14420,15 @@
       "license_name": "Official Malaysian legislation published by the Attorney General's Chambers. Copyright Government of Malaysia. Free public access for informational purposes; Malaysian Copyright Act 1987 applies.",
       "license_url": null,
       "commercial_use": true
+    },
+    {
+      "id": "MY/EJudiciary-CaseLaw",
+      "country": "MY",
+      "name": "Malaysia E-Judiciary Case Law Database",
+      "license_id": "custom-terms",
+      "license_name": "Portal copyright notice (written consent to copy); judicial decisions excluded from copyright by Copyright Act 1987 s.3",
+      "license_url": "https://www.kehakiman.gov.my/ms/hakcipta",
+      "commercial_use": false
     },
     {
       "id": "MY/LFSA-Legislation",
@@ -14422,6 +14800,15 @@
       "commercial_use": true
     },
     {
+      "id": "NL/Belastingdienst-Kennisgroepen",
+      "country": "NL",
+      "name": "Belastingdienst Knowledge Group Positions (Kennisgroepen standpunten)",
+      "license_id": "cc0-1.0",
+      "license_name": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercial_use": true
+    },
+    {
       "id": "NL/CRvB",
       "country": "NL",
       "name": "Dutch Central Appeals Tribunal",
@@ -14641,6 +15028,15 @@
       "id": "NO/Sivilombudet",
       "country": "NO",
       "name": "Norwegian Parliamentary Ombudsman Statements (Sivilombudet)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (åndsverkloven § 14 — statements by public authorities)",
+      "license_url": "https://lovdata.no/lov/2018-06-15-40/§14",
+      "commercial_use": true
+    },
+    {
+      "id": "NO/Skatteetaten-Handboker",
+      "country": "NO",
+      "name": "Skatteetaten Handbooks (Skatte-ABC, VAT Handbook and others)",
       "license_id": "pd-gov",
       "license_name": "Public domain (åndsverkloven § 14 — statements by public authorities)",
       "license_url": "https://lovdata.no/lov/2018-06-15-40/§14",
@@ -14965,9 +15361,9 @@
       "id": "PE/SUNAT-Informes",
       "country": "PE",
       "name": "Peru SUNAT Tax Authority Guidance (Informes)",
-      "license_id": "ogd",
-      "license_name": "Open Government Data",
-      "license_url": "https://www.sunat.gob.pe",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (Decreto Legislativo 822, art. 9(b))",
+      "license_url": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/es/pe/pe077es.pdf",
       "commercial_use": true
     },
     {
@@ -15121,6 +15517,15 @@
       "license_id": "ogd",
       "license_name": "Open Government Data",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "PK/KPCode",
+      "country": "PK",
+      "name": "Khyber Pakhtunkhwa Provincial Code",
+      "license_id": "pd-gov",
+      "license_name": "Khyber Pakhtunkhwa laws (Copyright Ordinance 1962 s.57(1)(q)(i), Gazette matter free to reproduce)",
+      "license_url": "https://www.wipo.int/wipolex/en/text/129350",
       "commercial_use": true
     },
     {
@@ -15496,18 +15901,18 @@
       "id": "PT/DGPJ-ClausulasAbusivas",
       "country": "PT",
       "name": "Portuguese Unfair Contract Terms case law (DGPJ Cláusulas Abusivas)",
-      "license_id": "ogd",
-      "license_name": "Open Government Data",
-      "license_url": "https://dados.gov.pt",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (CDADC art. 8(1) — court decisions)",
+      "license_url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=484&tabela=leis",
       "commercial_use": true
     },
     {
       "id": "PT/DGSI",
       "country": "PT",
       "name": "Portuguese Courts of Appeal (DGSI - all sub-databases)",
-      "license_id": "ogd",
-      "license_name": "Open Government Data",
-      "license_url": "https://dados.gov.pt",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (CDADC art. 8(1) — court decisions)",
+      "license_url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=484&tabela=leis",
       "commercial_use": true
     },
     {
@@ -15550,10 +15955,10 @@
       "id": "PT/ROA",
       "country": "PT",
       "name": "Revista da Ordem dos Advogados — Portuguese Bar Association Journal",
-      "license_id": "ogd",
-      "license_name": "Open Access (Ordem dos Advogados)",
+      "license_id": "custom-terms",
+      "license_name": "Ordem dos Advogados — all rights reserved (no open licence)",
       "license_url": "https://portal.oa.pt/publicacoes/revista-da-ordem-dos-advogados/",
-      "commercial_use": true
+      "commercial_use": false
     },
     {
       "id": "PT/SRIJ",
@@ -15589,6 +15994,15 @@
       "license_id": "pd-gov",
       "license_name": "Public Domain (Government)",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "PW/NationalCode",
+      "country": "PW",
+      "name": "Palau National Code (palaulaw.gov.pw)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — official legislative texts (39 PNC § 811(b)(2))",
+      "license_url": "https://www.palaulaw.gov.pw/pnc/39",
       "commercial_use": true
     },
     {
@@ -15916,6 +16330,15 @@
       "commercial_use": true
     },
     {
+      "id": "RU/ConstitutionalCourt",
+      "country": "RU",
+      "name": "Russia Constitutional Court Decisions (official publication portal)",
+      "license_id": "pd-gov",
+      "license_name": "Russian official document — public domain (Civil Code art. 1259(6))",
+      "license_url": "http://publication.pravo.gov.ru/",
+      "commercial_use": true
+    },
+    {
       "id": "RU/FNS-TaxLetters",
       "country": "RU",
       "name": "Russia Federal Tax Service Guidance Letters and Explanations (nalog.gov.ru)",
@@ -16057,6 +16480,15 @@
       "license_id": "ogd",
       "license_name": "Open Government Data",
       "license_url": "https://rulebook.sama.gov.sa/en/terms-and-conditions",
+      "commercial_use": true
+    },
+    {
+      "id": "SA/ZATCA-Regulations",
+      "country": "SA",
+      "name": "ZATCA Zakat, Tax and Customs Regulations",
+      "license_id": "pd-gov",
+      "license_name": "Saudi Copyright Law art. 4(1) (official texts excluded; circulation rules apply)",
+      "license_url": "https://misa.gov.sa/app/uploads/2025/08/Copyright-Law.pdf",
       "commercial_use": true
     },
     {
@@ -16276,6 +16708,15 @@
       "commercial_use": false
     },
     {
+      "id": "SG/IPOS-Decisions",
+      "country": "SG",
+      "name": "Singapore Intellectual Property Office (IPOS) hearing decisions",
+      "license_id": "custom-terms",
+      "license_name": "IPOS Terms of Use (all rights reserved; authorisation required to reproduce)",
+      "license_url": "https://www.ipos.gov.sg/terms-of-use/",
+      "commercial_use": false
+    },
+    {
       "id": "SG/IRAS-AdvanceRulings",
       "country": "SG",
       "name": "Singapore IRAS Advance Rulings (Summaries)",
@@ -16393,6 +16834,15 @@
       "commercial_use": true
     },
     {
+      "id": "SI/FURS-TaxGuidance",
+      "country": "SI",
+      "name": "Slovenia Financial Administration (FURS) — explanations, instructions and detailed descriptions",
+      "license_id": "pd-gov",
+      "license_name": "Official texts — not protected by copyright (ZASP art. 9(1)(2))",
+      "license_url": "https://pisrs.si/pregledPredpisa?id=ZAKO403",
+      "commercial_use": true
+    },
+    {
       "id": "SI/IPRS",
       "country": "SI",
       "name": "Slovenian Data Protection Authority (IP RS)",
@@ -16445,6 +16895,15 @@
       "license_name": "Public domain (Slovak Copyright Act 185/2015, § 5(b))",
       "license_url": "https://static.slov-lex.sk/static/SK/ZZ/2015/185/",
       "commercial_use": true
+    },
+    {
+      "id": "SK/FinancnaSprava-TaxGuidance",
+      "country": "SK",
+      "name": "Tax guidance of the Slovak Financial Administration (Finančná správa SR) — methodological instructions, guidelines and commission conclusions",
+      "license_id": "unverified",
+      "license_name": "Unverified — site states \"Copyright © Finančné riaditeľstvo SR\"; no reuse terms",
+      "license_url": "https://www.financnasprava.sk/sk/o-portali-fs",
+      "commercial_use": false
     },
     {
       "id": "SK/PMU",
@@ -16933,6 +17392,15 @@
       "commercial_use": true
     },
     {
+      "id": "TD/PresidenceActes",
+      "country": "TD",
+      "name": "Chad Presidential Decrees and Laws (Présidence de la République)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (official texts, Law No. 005/PR/2003 art. 9, Chad)",
+      "license_url": "https://www.wipo.int/wipolex/en/legislation/details/8047",
+      "commercial_use": true
+    },
+    {
       "id": "TG/CourConstitutionnelle",
       "country": "TG",
       "name": "Togo Constitutional Court Decisions",
@@ -17026,9 +17494,9 @@
       "id": "TH/SEC",
       "country": "TH",
       "name": "Thailand Securities and Exchange Commission Enforcement",
-      "license_id": "ogd",
-      "license_name": "Thai Government Publication — SEC enforcement actions published for public transparency",
-      "license_url": null,
+      "license_id": "pd-gov",
+      "license_name": "Official works outside copyright (Thai Copyright Act B.E. 2537, s.7)",
+      "license_url": "https://ipthailand.go.th/images/26669/2566/laws/COPYRIGHT%20ACT%20B.E.%202537%20(1994).pdf",
       "commercial_use": true
     },
     {
@@ -17155,6 +17623,15 @@
       "license_id": "pd-gov",
       "license_name": "Public domain (government)",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "TM/OSCE-LegalDB",
+      "country": "TM",
+      "name": "OSCE Turkmenistan Legal Database",
+      "license_id": "custom-terms",
+      "license_name": "OSCE Centre in Ashgabat copyright notice: reproduction authorised with acknowledgement",
+      "license_url": "http://www.turkmenlegaldatabase.info/copyright-notice.html",
       "commercial_use": true
     },
     {
@@ -17288,8 +17765,8 @@
       "country": "TR",
       "name": "Turkish Revenue Administration Tax Rulings (Özelgeler)",
       "license_id": "ogd",
-      "license_name": "Government open access — Turkish Revenue Administration tax rulings (ozelgeler). Official government documents are publicly accessible; legal texts are not copyrightable under Turkish IP law (Art. 31 of Law No. 5846).",
-      "license_url": null,
+      "license_name": "Law No. 5846 (FSEK) art. 31 — published official texts free to reuse; özelgeler are not named in the article and the text is read from a private archive (verify before commercial reuse).",
+      "license_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.5846.pdf",
       "commercial_use": true
     },
     {
@@ -17824,6 +18301,15 @@
       "commercial_use": true
     },
     {
+      "id": "UG/Parliament-Acts",
+      "country": "UG",
+      "name": "Uganda Parliament Acts (Official PDFs)",
+      "license_id": "pd-gov",
+      "license_name": "Uganda enactments (Copyright and Neighbouring Rights Act 2006 s.7(1)(a), no copyright in Acts)",
+      "license_url": "https://judiciary.go.ug/files/downloads/Act%20No.19%20of%202006%20Copyright%20and%20Neighbouring%20RightsAct.pdf",
+      "commercial_use": true
+    },
+    {
       "id": "UG/TAT-Decisions",
       "country": "UG",
       "name": "Uganda Tax Appeals Tribunal — Rulings",
@@ -18024,7 +18510,7 @@
     {
       "id": "UK/FTT-Tax",
       "country": "UK",
-      "name": "UK First-tier Tribunal - Tax Chamber",
+      "name": "UK Upper Tribunal (Tax and Chancery Chamber) decisions (GOV.UK)",
       "license_id": "ogl-3.0",
       "license_name": "OGL v3.0",
       "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
@@ -18130,9 +18616,27 @@
       "commercial_use": true
     },
     {
+      "id": "UK/HMRC-Guidance",
+      "country": "UK",
+      "name": "HMRC guidance on GOV.UK (notices, Revenue and Customs Briefs, guides)",
+      "license_id": "ogl-3.0",
+      "license_name": "OGL v3.0",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "commercial_use": true
+    },
+    {
       "id": "UK/HMRC-Manuals",
       "country": "UK",
       "name": "HMRC Tax Guidance Manuals",
+      "license_id": "ogl-3.0",
+      "license_name": "OGL v3.0",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "commercial_use": true
+    },
+    {
+      "id": "UK/HMRC-TaxTreaties",
+      "country": "UK",
+      "name": "UK tax treaties (HMRC, GOV.UK)",
       "license_id": "ogl-3.0",
       "license_name": "OGL v3.0",
       "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
@@ -18744,11 +19248,20 @@
     {
       "id": "US/AL-Legislation",
       "country": "US",
-      "name": "Alabama Code of 1975 (ALISON GraphQL)",
-      "license_id": "pd-us",
-      "license_name": "Public domain — 17 U.S.C. § 105",
-      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "name": "Alabama Code of 1975 (Legislature GraphQL)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — government edicts doctrine (Georgia v. Public.Resource.Org, 2020)",
+      "license_url": "https://www.supremecourt.gov/opinions/19pdf/18-1150_7m58.pdf",
       "commercial_use": true
+    },
+    {
+      "id": "US/AL-TaxGuidance",
+      "country": "US",
+      "name": "Alabama Department of Revenue — Revenue Rulings",
+      "license_id": "custom-terms",
+      "license_name": "No published reuse terms (Alabama Department of Revenue)",
+      "license_url": "https://www.revenue.alabama.gov/disclaimer/",
+      "commercial_use": false
     },
     {
       "id": "US/AL-TaxTribunal",
@@ -18767,6 +19280,15 @@
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
+    },
+    {
+      "id": "US/AR-CodeOfRules",
+      "country": "US",
+      "name": "Code of Arkansas Rules (CAR) — official online edition",
+      "license_id": "custom-terms",
+      "license_name": "© Arkansas State Government (site notice) — no reuse licence published; rules arguably uncopyrightable government edicts",
+      "license_url": "https://codeofarrules.arkansas.gov/",
+      "commercial_use": false
     },
     {
       "id": "US/AR-Courts",
@@ -18850,6 +19372,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/BIS-Enforcement",
+      "country": "US",
+      "name": "Bureau of Industry and Security Enforcement Orders",
+      "license_id": "pd-us",
+      "license_name": "US Public Domain (17 USC § 105)",
+      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "commercial_use": true
+    },
+    {
       "id": "US/BRB",
       "country": "US",
       "name": "Benefits Review Board — Decisions and Orders (Longshore and Black Lung)",
@@ -18884,6 +19415,15 @@
       "license_name": "CC BY-NC-SA 2.5 (Cornell LII markup); LII claims no copyright in the regulation text",
       "license_url": "https://www.law.cornell.edu/lii/terms/documentation",
       "commercial_use": false
+    },
+    {
+      "id": "US/CA-CDTFA-Annotations",
+      "country": "US",
+      "name": "California Department of Tax and Fee Administration — Business Taxes Law Guide Annotations",
+      "license_id": "pd-us",
+      "license_name": "CDTFA Conditions of Use — website information considered public domain",
+      "license_url": "https://cdtfa.ca.gov/use.htm",
+      "commercial_use": true
     },
     {
       "id": "US/CA-CPUC",
@@ -19021,9 +19561,9 @@
       "commercial_use": true
     },
     {
-      "id": "US/CBP-Rulings",
+      "id": "US/CBP-CustomsBulletin",
       "country": "US",
-      "name": "Customs and Border Protection Rulings (CROSS)",
+      "name": "Customs Bulletin and Decisions (U.S. Customs and Border Protection)",
       "license_id": "pd-us",
       "license_name": "US Public Domain",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
@@ -19224,7 +19764,7 @@
       "name": "Cherokee Nation Attorney General Opinions",
       "license_id": "pd-gov",
       "license_name": "Tribal government edict — public record",
-      "license_url": "https://attorneygeneral.cherokee.org/opinions/",
+      "license_url": "https://attorneygeneral.cherokee.gov/opinions/",
       "commercial_use": true
     },
     {
@@ -19412,7 +19952,7 @@
       "country": "US",
       "name": "Delaware Code (delcode.delaware.gov)",
       "license_id": "pd-us",
-      "license_name": "Public domain — 17 U.S.C. § 105",
+      "license_name": "Public domain — U.S. government edict (official Delaware Code)",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
     },
@@ -19442,6 +19982,15 @@
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
+    },
+    {
+      "id": "US/DE-TaxGuidance",
+      "country": "US",
+      "name": "Delaware Division of Revenue — Technical Information Memorandums and FAQs",
+      "license_id": "custom-terms",
+      "license_name": "No reuse terms published (footer: 'Built by the Government Information Center ©MMXXVI Delaware.gov')",
+      "license_url": null,
+      "commercial_use": false
     },
     {
       "id": "US/DOE-OHA",
@@ -19579,6 +20128,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/FDIC-Enforcement",
+      "country": "US",
+      "name": "FDIC Enforcement Decisions and Orders",
+      "license_id": "pd-us",
+      "license_name": "Public domain — 17 U.S.C. § 105",
+      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "commercial_use": true
+    },
+    {
       "id": "US/FEC-Legal",
       "country": "US",
       "name": "US Federal Election Commission — Advisory Opinions & Enforcement Matters (MURs)",
@@ -19655,8 +20213,8 @@
       "country": "US",
       "name": "Florida Department of Revenue — Technical Assistance Advisements (TAA)",
       "license_id": "pd-us",
-      "license_name": "Public domain — 17 U.S.C. § 105",
-      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "license_name": "Public domain — Florida public records, no agency copyright (s. 213.22, ch. 119, F.S.; Microdecisions v. Skinner)",
+      "license_url": "https://law.justia.com/cases/florida/second-district-court-of-appeal/2004/2d03-3346.html",
       "commercial_use": true
     },
     {
@@ -19793,6 +20351,15 @@
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
+    },
+    {
+      "id": "US/GA-TaxGuidance",
+      "country": "US",
+      "name": "Georgia Department of Revenue — Letter Rulings and Policy Bulletins",
+      "license_id": "custom-terms",
+      "license_name": "No published reuse terms (© Georgia.gov)",
+      "license_url": null,
+      "commercial_use": false
     },
     {
       "id": "US/GA-TaxTribunal",
@@ -20101,6 +20668,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/IRS-FAQs",
+      "country": "US",
+      "name": "IRS Frequently Asked Questions and Tax Topics (irs.gov)",
+      "license_id": "pd-us",
+      "license_name": "Public domain — 17 U.S.C. § 105",
+      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "commercial_use": true
+    },
+    {
       "id": "US/IRS-IRB",
       "country": "US",
       "name": "IRS Internal Revenue Bulletins (Tax Doctrine)",
@@ -20128,9 +20704,27 @@
       "commercial_use": true
     },
     {
+      "id": "US/IRS-Publications",
+      "country": "US",
+      "name": "IRS Publications, Instructions and Notices",
+      "license_id": "pd-us",
+      "license_name": "US Public Domain",
+      "license_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+      "commercial_use": true
+    },
+    {
       "id": "US/IRS_IRB",
       "country": "US",
       "name": "Internal Revenue Bulletins (Revenue Rulings, Procedures)",
+      "license_id": "pd-us",
+      "license_name": "Public domain — 17 U.S.C. § 105",
+      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "commercial_use": true
+    },
+    {
+      "id": "US/IndianAffairs-Directives",
+      "country": "US",
+      "name": "Indian Affairs Directives — Indian Affairs Manual, National Policy Memoranda, Handbooks and Orders (bia.gov)",
       "license_id": "pd-us",
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
@@ -20227,6 +20821,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/KY-Legislation",
+      "country": "US",
+      "name": "Kentucky Revised Statutes (legislature.ky.gov)",
+      "license_id": "pd-us",
+      "license_name": "Public domain — government edicts doctrine (Compendium III § 313.6(C)(2))",
+      "license_url": "https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf",
+      "commercial_use": true
+    },
+    {
       "id": "US/KY-PSC",
       "country": "US",
       "name": "Kentucky Public Service Commission — Orders",
@@ -20243,6 +20846,15 @@
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
+    },
+    {
+      "id": "US/KY-TaxGuidance",
+      "country": "US",
+      "name": "Kentucky Department of Revenue — Final Rulings and Guidance Library",
+      "license_id": "custom-terms",
+      "license_name": "© Commonwealth of Kentucky. All rights reserved (site footer)",
+      "license_url": null,
+      "commercial_use": false
     },
     {
       "id": "US/LA-AGOpinions",
@@ -20331,6 +20943,15 @@
       "name": "Louisiana Department of Revenue — Policy Documents (Revenue Rulings, PLRs, RIBs)",
       "license_id": "pd-us",
       "license_name": "Public domain — 17 U.S.C. § 105",
+      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "commercial_use": true
+    },
+    {
+      "id": "US/MA-AGOpinions",
+      "country": "US",
+      "name": "Massachusetts Attorney General Opinions",
+      "license_id": "pd-us",
+      "license_name": "Public domain — US state government work",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
     },
@@ -20470,6 +21091,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/MD-TaxGuidance",
+      "country": "US",
+      "name": "Comptroller of Maryland — Legal Library (Tax Alerts, Technical Bulletins, Administrative Releases)",
+      "license_id": "custom-terms",
+      "license_name": "Copyright Comptroller of Maryland — all rights reserved (no reuse terms published)",
+      "license_url": "https://www.marylandcomptroller.gov/legal-library.html",
+      "commercial_use": false
+    },
+    {
       "id": "US/ME-AGOpinions",
       "country": "US",
       "name": "Maine Attorney General Opinions",
@@ -20522,6 +21152,15 @@
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
+    },
+    {
+      "id": "US/ME-TaxGuidance",
+      "country": "US",
+      "name": "Maine Revenue Services — Tax Bulletins, Guidance Documents & Maine Tax Alert",
+      "license_id": "unverified",
+      "license_name": "Unverified — Maine state government work; maine.gov states 'All rights reserved', no reuse terms published",
+      "license_url": "https://www.maine.gov/portal/policies/disclaimer.html",
+      "commercial_use": false
     },
     {
       "id": "US/MI-AdminCode",
@@ -21226,6 +21865,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/NV-TaxGuidance",
+      "country": "US",
+      "name": "Nevada Department of Taxation — Technical Bulletins, Guidance Letters & Nevada Tax Notes",
+      "license_id": "unverified",
+      "license_name": "Unverified — Nevada state government work; nv.gov states 'Copyright © 2026 State of Nevada - All Rights Reserved', no reuse terms published",
+      "license_url": "https://www.nv.gov/privacy-policy",
+      "commercial_use": false
+    },
+    {
       "id": "US/NY-AGOpinions",
       "country": "US",
       "name": "New York Attorney General Legal Opinions",
@@ -21379,6 +22027,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/OH-TaxGuidance",
+      "country": "US",
+      "name": "Ohio Department of Taxation — Tax Commissioner Opinions & Information Releases",
+      "license_id": "unverified",
+      "license_name": "Unverified — Ohio state government work, no reuse terms published",
+      "license_url": "https://codes.ohio.gov/orc/5703.53",
+      "commercial_use": false
+    },
+    {
       "id": "US/OK-AGOpinions",
       "country": "US",
       "name": "Oklahoma Attorney General Opinions",
@@ -21404,6 +22061,15 @@
       "license_name": "Public domain — 17 U.S.C. § 105",
       "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
       "commercial_use": true
+    },
+    {
+      "id": "US/OK-LetterRulings",
+      "country": "US",
+      "name": "Oklahoma Tax Commission — Letter Rulings",
+      "license_id": "unverified",
+      "license_name": "Unverified — Oklahoma state government work; oklahoma.gov states '© 2019 The State of Oklahoma', no reuse terms published",
+      "license_url": "https://oklahoma.gov/tax/terms-of-use.html",
+      "commercial_use": false
     },
     {
       "id": "US/OK-OCC",
@@ -21829,6 +22495,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/SD-TaxGuidance",
+      "country": "US",
+      "name": "South Dakota Department of Revenue — Tax Facts, Tax Guides & Publications",
+      "license_id": "unverified",
+      "license_name": "Unverified — South Dakota state government work; dor.sd.gov states '© Copyright 2026 - State of South Dakota', no reuse terms published",
+      "license_url": "https://dor.sd.gov/",
+      "commercial_use": false
+    },
+    {
       "id": "US/SEC-AdminProceedings",
       "country": "US",
       "name": "SEC Administrative Proceedings",
@@ -22018,6 +22693,15 @@
       "commercial_use": true
     },
     {
+      "id": "US/USITC-HTS",
+      "country": "US",
+      "name": "Harmonized Tariff Schedule of the United States (USITC)",
+      "license_id": "pd-us",
+      "license_name": "US Public Domain",
+      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "commercial_use": true
+    },
+    {
       "id": "US/UT-AdminCode",
       "country": "US",
       "name": "Utah Administrative Code — Office of Administrative Rules",
@@ -22183,9 +22867,9 @@
       "id": "US/VT-Legislation",
       "country": "US",
       "name": "Vermont Statutes Online (legislature.vermont.gov)",
-      "license_id": "pd-us",
-      "license_name": "Public domain — 17 U.S.C. § 105",
-      "license_url": "https://www.law.cornell.edu/uscode/text/17/105",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (government edicts; Georgia v. Public.Resource.Org, 590 U.S. 255 (2020))",
+      "license_url": "https://legislature.vermont.gov/home/site-resources/disclaimers",
       "commercial_use": true
     },
     {
@@ -22499,7 +23183,7 @@
       "country": "UY",
       "name": "Uruguay DGI Written Tax Consultations and Publications (gub.uy/dgi)",
       "license_id": "ogd",
-      "license_name": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones",
+      "license_name": "Open government data",
       "license_url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones",
       "commercial_use": true
     },
@@ -22610,6 +23294,15 @@
       "license_name": "Copyright Financial Services Authority, St Vincent and the Grenadines. Regulatory documents published for public access. No formal open licence specified.",
       "license_url": null,
       "commercial_use": true
+    },
+    {
+      "id": "VC/FinanceLegislation",
+      "country": "VC",
+      "name": "SVG Ministry of Finance Legislation",
+      "license_id": "custom-terms",
+      "license_name": "Crown copyright (SVG Copyright Act, Cap. 311, s. 21); site footer '© Government of Saint Vincent and the Grenadines', no published reuse terms",
+      "license_url": "https://www.wipo.int/wipolex/en/text/234372",
+      "commercial_use": false
     },
     {
       "id": "VC/GazetteVC",
@@ -22756,6 +23449,15 @@
       "commercial_use": true
     },
     {
+      "id": "VN/SupremeCourt",
+      "country": "VN",
+      "name": "Vietnam Supreme Court Case Law Database",
+      "license_id": "pd-gov",
+      "license_name": "Judicial documents excluded from copyright (Law on Intellectual Property art. 15(2)); site asks for source attribution",
+      "license_url": "https://anle.toaan.gov.vn/",
+      "commercial_use": true
+    },
+    {
       "id": "VN/ThuVienPhapLuat",
       "country": "VN",
       "name": "Thu Vien Phap Luat (Legal Library)",
@@ -22895,8 +23597,8 @@
       "country": "XK",
       "name": "Gazeta Zyrtare - Kosovo Official Gazette",
       "license_id": "pd-gov",
-      "license_name": "Public domain — Kosovo official gazette legislation. Government legal texts are not subject to copyright under Kosovo law.",
-      "license_url": null,
+      "license_name": "Public domain — official texts of a legislative, administrative and judicial nature are excluded from copyright (Kosovo Law No. 08/L-205, Art. 6(1)).",
+      "license_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=83132",
       "commercial_use": true
     },
     {
@@ -23110,10 +23812,10 @@
       "id": "ZM/SEC-Directives",
       "country": "ZM",
       "name": "Zambia Securities and Exchange Commission — Directives & Guidelines",
-      "license_id": "ogd",
-      "license_name": "Government of Zambia open data",
-      "license_url": null,
-      "commercial_use": true
+      "license_id": "unverified",
+      "license_name": "Unverified — SEC Zambia publishes no reuse terms",
+      "license_url": "https://www.seczambia.org.zm/about/website-disclaimer/",
+      "commercial_use": false
     },
     {
       "id": "ZM/WIPOLex",
