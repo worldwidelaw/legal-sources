@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T18:11:29.273464+00:00",
+  "generated_at": "2026-12-05T02:12:54.657661+00:00",
   "summary": {
-    "total_complete": 2631,
-    "commercial_ok": 2252,
+    "total_complete": 2632,
+    "commercial_ok": 2253,
     "non_commercial": 359,
     "commercial_unknown": 20,
     "unverified": 62,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 550
+      "count": 551
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -13744,6 +13744,15 @@
       "license_id": "odbl-1.0",
       "license_name": "ODbL 1.0",
       "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "commercial_use": true
+    },
+    {
+      "id": "ML/DGI-TaxTexts",
+      "country": "ML",
+      "name": "Mali Direction Générale des Impôts — tax doctrine and tax texts",
+      "license_id": "pd-gov",
+      "license_name": "Official texts excluded from copyright (revised Bangui Agreement, Annex VII, art. 7(i))",
+      "license_url": "https://sgg-mali.ml/conventions/oapi-accord-bangui-revise.pdf",
       "commercial_use": true
     },
     {
