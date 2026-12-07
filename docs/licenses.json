@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T02:14:32.381134+00:00",
+  "generated_at": "2026-12-07T14:11:44.438213+00:00",
   "summary": {
-    "total_complete": 2632,
+    "total_complete": 2633,
     "commercial_ok": 2253,
-    "non_commercial": 359,
+    "non_commercial": 360,
     "commercial_unknown": 20,
     "unverified": 62,
     "unique_license_ids": 30
@@ -32,7 +32,7 @@
       "display_name": "Custom terms of use",
       "url": null,
       "commercial_use": null,
-      "count": 301
+      "count": 302
     },
     "cc-by-4.0": {
       "display_name": "CC BY 4.0",
@@ -317,6 +317,15 @@
       "license_name": "https://www.adgm.com/operating-in-adgm/additional-obligations-of-financial-services-entities/enforcement/regulatory-actions",
       "license_url": "https://www.adgm.com/operating-in-adgm/additional-obligations-of-financial-services-entities/enforcement/regulatory-actions",
       "commercial_use": true
+    },
+    {
+      "id": "AE/FTA-Legislation",
+      "country": "AE",
+      "name": "UAE Federal Tax Authority Tax Legislation",
+      "license_id": "custom-terms",
+      "license_name": "Official texts excluded from copyright (UAE Decree-Law 38/2021 art. 3(2)); FTA site terms s. 9.2 non-commercial",
+      "license_url": "https://tax.gov.ae/en/content/terms.conditions.aspx",
+      "commercial_use": false
     },
     {
       "id": "AE/FTA-PublicClarifications",
