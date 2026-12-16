@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T10:11:43.178537+00:00",
+  "generated_at": "2026-12-16T04:10:00.749872+00:00",
   "summary": {
-    "total_complete": 2647,
-    "commercial_ok": 2248,
+    "total_complete": 2648,
+    "commercial_ok": 2249,
     "non_commercial": 380,
     "commercial_unknown": 19,
     "unverified": 60,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 561
+      "count": 562
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -12754,6 +12754,15 @@
       "license_id": "ogd",
       "license_name": "Open Government Data (Kazakhstan)",
       "license_url": "https://adilet.zan.kz/",
+      "commercial_use": true
+    },
+    {
+      "id": "KZ/SRC-TaxGuidance",
+      "country": "KZ",
+      "name": "State Revenue Committee (KGD) — Knowledge Base of tax, customs and currency-control explanations",
+      "license_id": "pd-gov",
+      "license_name": "Not subject to copyright — official documents (Law of the Republic of Kazakhstan No. 6-I on Copyright and Related Rights, Article 8)",
+      "license_url": "https://www.wipo.int/wipolex/en/legislation/details/22603",
       "commercial_use": true
     },
     {
