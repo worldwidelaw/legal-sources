@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:07:48.439240+00:00",
+  "generated_at": "2026-12-18T04:10:20.985079+00:00",
   "summary": {
-    "total_complete": 2648,
-    "commercial_ok": 2249,
+    "total_complete": 2649,
+    "commercial_ok": 2250,
     "non_commercial": 380,
     "commercial_unknown": 19,
     "unverified": 60,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 562
+      "count": 563
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -2350,6 +2350,15 @@
       "license_id": "pd-gov",
       "license_name": "Brazilian Public Domain (Government Acts)",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "BR/TRT20",
+      "country": "BR",
+      "name": "Tribunal Regional do Trabalho da 20ª Região (Sergipe) — Banco de Sentenças",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — Brazilian Copyright Law (Lei 9.610/1998), art. 8, IV",
+      "license_url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-publicacaooriginal-1-pl.html",
       "commercial_use": true
     },
     {
