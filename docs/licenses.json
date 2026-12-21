@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:10:27.107786+00:00",
+  "generated_at": "2026-12-21T04:11:05.795153+00:00",
   "summary": {
-    "total_complete": 2651,
-    "commercial_ok": 2252,
+    "total_complete": 2652,
+    "commercial_ok": 2253,
     "non_commercial": 380,
     "commercial_unknown": 19,
     "unverified": 60,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 565
+      "count": 566
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -17731,6 +17731,15 @@
       "license_id": "pd-gov",
       "license_name": "Public domain (government)",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "TM/InvestGov",
+      "country": "TM",
+      "name": "Invest in Turkmenistan — Normative legal acts (Ministry of Finance and Economy)",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — official documents (Law of Turkmenistan on Copyright and Related Rights, Art. 7)",
+      "license_url": "https://www.wipo.int/wipolex/en/legislation/details/20204",
       "commercial_use": true
     },
     {
