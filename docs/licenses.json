@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T06:15:11.962086+00:00",
+  "generated_at": "2026-12-22T14:09:31.850737+00:00",
   "summary": {
-    "total_complete": 2652,
-    "commercial_ok": 2253,
+    "total_complete": 2653,
+    "commercial_ok": 2254,
     "non_commercial": 380,
     "commercial_unknown": 19,
     "unverified": 60,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 566
+      "count": 567
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -23635,6 +23635,15 @@
       "license_id": "ogd",
       "license_name": "Official Vietnamese legislation — public government data from the Ministry of Justice. Vietnamese legal documents are official state acts and not subject to copyright under Vietnamese Intellectual Property Law (Art. 15.1).",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "VN/SSC",
+      "country": "VN",
+      "name": "Ủy ban Chứng khoán Nhà nước (State Securities Commission of Viet Nam) — Hỏi đáp pháp luật",
+      "license_id": "pd-gov",
+      "license_name": "Public domain (Vietnamese administrative documents, IP Law art. 15)",
+      "license_url": "https://www.wipo.int/wipolex/en/legislation/details/12011",
       "commercial_use": true
     },
     {
