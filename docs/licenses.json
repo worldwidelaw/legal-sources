@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T02:11:58.629230+00:00",
+  "generated_at": "2026-12-23T10:09:04.871355+00:00",
   "summary": {
-    "total_complete": 2654,
-    "commercial_ok": 2255,
+    "total_complete": 2655,
+    "commercial_ok": 2256,
     "non_commercial": 380,
     "commercial_unknown": 19,
     "unverified": 60,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 568
+      "count": 569
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -2367,6 +2367,15 @@
       "name": "Tribunal Regional do Trabalho da 20ª Região (Sergipe) — Banco de Sentenças",
       "license_id": "pd-gov",
       "license_name": "Public domain — Brazilian Copyright Law (Lei 9.610/1998), art. 8, IV",
+      "license_url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-publicacaooriginal-1-pl.html",
+      "commercial_use": true
+    },
+    {
+      "id": "BR/TRT3",
+      "country": "BR",
+      "name": "Tribunal Regional do Trabalho da 3ª Região (TRT-MG) — Jurisprudência uniformizada",
+      "license_id": "pd-gov",
+      "license_name": "Public domain — Lei 9.610/1998, art. 8º, IV (decisões judiciais e demais atos oficiais)",
       "license_url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-publicacaooriginal-1-pl.html",
       "commercial_use": true
     },
