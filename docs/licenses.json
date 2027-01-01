@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:15:24.996088+00:00",
+  "generated_at": "2027-01-01T16:09:21.474073+00:00",
   "summary": {
-    "total_complete": 2657,
-    "commercial_ok": 2258,
+    "total_complete": 2658,
+    "commercial_ok": 2259,
     "non_commercial": 380,
     "commercial_unknown": 19,
     "unverified": 60,
@@ -20,7 +20,7 @@
       "display_name": "Public domain (government works)",
       "url": null,
       "commercial_use": true,
-      "count": 571
+      "count": 572
     },
     "pd-us": {
       "display_name": "Public domain — 17 U.S.C. 105",
@@ -3394,6 +3394,15 @@
       "license_id": "pd-gov",
       "license_name": "Public domain (government)",
       "license_url": null,
+      "commercial_use": true
+    },
+    {
+      "id": "CI/CourDesComptes",
+      "country": "CI",
+      "name": "Cour des comptes de Côte d'Ivoire",
+      "license_id": "pd-gov",
+      "license_name": "Official texts, outside copyright (Côte d'Ivoire, Law 2016-555, art. 10)",
+      "license_url": "https://www.wipo.int/wipolex/en/legislation/details/16840",
       "commercial_use": true
     },
     {
